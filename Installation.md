@@ -3,11 +3,18 @@ Add the plugin to the project:
 ```
 npm install --save @nuxtjs/apollo
 ```
+or
+```
+yarn add @nuxtjs/apollo
+```
 If you are using `*.gql` or `*.graphql` files add graphql-tag to your dependencies
 ```
 npm install --save graphql-tag
 ```
-
+or
+```
+yarn add graphql-tag
+```
 Add `@nuxtjs/apollo` to `modules` section of `nuxt.config.js`
 
 ```bash
